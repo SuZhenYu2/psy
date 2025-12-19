@@ -56,5 +56,4 @@ springdoc:
   swagger-ui:
     path: /swagger-ui.html
   api-docs:
-    path: /v3/api-docs
-sk: sk-6953744c5a6949839ad87565ff0aeac4
+    path: /v3/api-doc
