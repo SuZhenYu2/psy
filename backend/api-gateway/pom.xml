@@ -15,6 +15,10 @@
 
     <dependencies>
         <dependency>
+            <groupId>com.psycheai</groupId>
+            <artifactId>common-service</artifactId>
+        </dependency>
+        <dependency>
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-starter-gateway</artifactId>
         </dependency>
@@ -61,6 +65,18 @@
             <scope>runtime</scope>
         </dependency>
         
+        <dependency>
+            <groupId>com.psycheai</groupId>
+            <artifactId>user-service</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.psycheai</groupId>
+            <artifactId>ai-service</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.psycheai</groupId>
+            <artifactId>data-service</artifactId>
+        </dependency>
         <!-- AI Service Dependencies -->
         <dependency>
             <groupId>org.springframework.boot</groupId>

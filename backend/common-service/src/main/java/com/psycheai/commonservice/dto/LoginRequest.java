@@ -1,4 +1,4 @@
-package com.psycheai.userservice.dto;
+package com.psycheai.commonservice.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

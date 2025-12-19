@@ -1,9 +1,9 @@
 package com.psycheai.apigateway.controller;
 
-import com.psycheai.apigateway.dto.LoginRequest;
-import com.psycheai.apigateway.dto.LoginResponse;
-import com.psycheai.apigateway.dto.RegisterRequest;
-import com.psycheai.apigateway.model.User;
+import com.psycheai.commonservice.dto.LoginRequest;
+import com.psycheai.commonservice.dto.LoginResponse;
+import com.psycheai.commonservice.dto.RegisterRequest;
+import com.psycheai.commonservice.model.User;
 import com.psycheai.apigateway.service.UserService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

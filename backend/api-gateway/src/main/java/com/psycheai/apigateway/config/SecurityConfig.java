@@ -26,7 +26,8 @@ public class SecurityConfig {
             )
             .csrf(csrf -> csrf.disable())
             .httpBasic(httpBasic -> httpBasic.disable())
-            .formLogin(formLogin -> formLogin.disable());
+            .formLogin(formLogin -> formLogin.disable())
+            .cors(cors -> cors.disable()); // 禁用CORS限制，允许所有跨域请求
 
         return serverHttpSecurity.build();
     }

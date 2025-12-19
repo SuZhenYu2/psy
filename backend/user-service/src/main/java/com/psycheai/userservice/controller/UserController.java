@@ -1,9 +1,9 @@
 package com.psycheai.userservice.controller;
 
-import com.psycheai.userservice.dto.LoginRequest;
-import com.psycheai.userservice.dto.LoginResponse;
-import com.psycheai.userservice.dto.RegisterRequest;
-import com.psycheai.userservice.model.User;
+import com.psycheai.commonservice.dto.LoginRequest;
+import com.psycheai.commonservice.dto.LoginResponse;
+import com.psycheai.commonservice.dto.RegisterRequest;
+import com.psycheai.commonservice.model.User;
 import com.psycheai.userservice.service.UserService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

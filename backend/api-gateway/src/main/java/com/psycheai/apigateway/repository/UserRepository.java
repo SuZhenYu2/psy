@@ -1,6 +1,6 @@
 package com.psycheai.apigateway.repository;
 
-import com.psycheai.apigateway.model.User;
+import com.psycheai.commonservice.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

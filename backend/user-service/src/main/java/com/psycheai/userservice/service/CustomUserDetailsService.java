@@ -1,6 +1,6 @@
 package com.psycheai.userservice.service;
 
-import com.psycheai.userservice.model.User;
+import com.psycheai.commonservice.model.User;
 import com.psycheai.userservice.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;

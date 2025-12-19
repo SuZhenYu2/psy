@@ -26,6 +26,29 @@
 
     <dependencyManagement>
         <dependencies>
+            <!-- Internal Service Dependencies -->
+            <dependency>
+                <groupId>com.psycheai</groupId>
+                <artifactId>common-service</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.psycheai</groupId>
+                <artifactId>user-service</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.psycheai</groupId>
+                <artifactId>ai-service</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.psycheai</groupId>
+                <artifactId>data-service</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            
+            <!-- External Dependencies -->
             <dependency>
                 <groupId>org.springframework.cloud</groupId>
                 <artifactId>spring-cloud-dependencies</artifactId>
@@ -56,6 +79,7 @@
     </dependencies>
 
     <modules>
+        <module>common-service</module>
         <module>api-gateway</module>
         <module>ai-service</module>
         <module>data-service</module>

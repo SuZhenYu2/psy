@@ -1,4 +1,4 @@
-package com.psycheai.apigateway.dto;
+package com.psycheai.commonservice.dto;
 
 import lombok.Data;
 

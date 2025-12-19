@@ -1,11 +1,11 @@
 package com.psycheai.userservice.service;
 
-import com.psycheai.userservice.dto.LoginRequest;
-import com.psycheai.userservice.dto.LoginResponse;
-import com.psycheai.userservice.dto.RegisterRequest;
-import com.psycheai.userservice.model.User;
+import com.psycheai.commonservice.dto.LoginRequest;
+import com.psycheai.commonservice.dto.LoginResponse;
+import com.psycheai.commonservice.dto.RegisterRequest;
+import com.psycheai.commonservice.model.User;
 import com.psycheai.userservice.repository.UserRepository;
-import com.psycheai.userservice.config.JwtUtil;
+import com.psycheai.commonservice.config.JwtUtil;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;

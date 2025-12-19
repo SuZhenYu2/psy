@@ -1,4 +1,4 @@
-package com.psycheai.userservice.model;
+package com.psycheai.commonservice.model;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;

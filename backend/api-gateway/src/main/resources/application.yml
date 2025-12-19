@@ -20,6 +20,11 @@ spring:
             allowedHeaders:
               - "*"
             allowCredentials: true
+      routes:
+        - id: user-service-route
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/user/**
   ai:
     dashscope:
       api-key: ${sk}

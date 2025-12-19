@@ -2,7 +2,6 @@ package com.psycheai.dataservice.model;
 
 import jakarta.persistence.Embeddable;
 import jakarta.persistence.Embedded;
-import jakarta.persistence.ElementCollection;
 
 import java.util.List;
 

@@ -1,11 +1,11 @@
 package com.psycheai.apigateway.service;
 
-import com.psycheai.apigateway.dto.LoginRequest;
-import com.psycheai.apigateway.dto.LoginResponse;
-import com.psycheai.apigateway.dto.RegisterRequest;
-import com.psycheai.apigateway.model.User;
+import com.psycheai.commonservice.dto.LoginRequest;
+import com.psycheai.commonservice.dto.LoginResponse;
+import com.psycheai.commonservice.dto.RegisterRequest;
+import com.psycheai.commonservice.model.User;
 import com.psycheai.apigateway.repository.UserRepository;
-import com.psycheai.apigateway.config.JwtUtil;
+import com.psycheai.commonservice.config.JwtUtil;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
