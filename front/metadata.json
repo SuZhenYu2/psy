@@ -1,0 +1,8 @@
+
+{
+  "name": "PsycheAI - Advanced Psychometric Scale Design System",
+  "description": "A professional-grade system for designing, managing, and analyzing positive psychology scales using AI. Features structured scale generation, psychometric validation suggestions, and personalized interpretation reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
